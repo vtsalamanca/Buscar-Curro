@@ -522,6 +522,19 @@
       "status": "plazo_desconocido",
       "title": "Título ILUNION VidaSénior - Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 24 oct 2026 Título ILUNION VidaSénior - Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 24 oct 2026 Título ILUNION VidaSénior - Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 24 oct 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
     },
+    "ilunion:75e4e582f6b5b12b530a": {
+      "act_type": "oferta",
+      "content_hash": "116f64ffb090920257c209b289f43eef09dc83ee3b9410876445c0ca16231f07",
+      "document_id": "ilunion:75e4e582f6b5b12b530a",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://empleo.ilunion.com/job/Madrid-ILUNION-VIDAS%C3%89NIOR_ENFERMERIA_%28HMD%29_RESIDENCIA-PARLA-Madr/1376322557/",
+      "province": "Madrid",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "PUESTO: ILUNION VIDASÉNIOR_ENFERMERIA_(H/M/D)_RESIDENCIA PARLA"
+    },
     "ilunion:7adf7af3f6d652f173ec": {
       "act_type": "oferta",
       "content_hash": "9a42e1d21d01eeb9eff892f09469de4d2141c92a81d35f11e35d1124eef06de2",
@@ -646,6 +659,19 @@
       "status": "plazo_desconocido",
       "title": "PUESTO: ILUNION VidaSénior - Limpieza con/sin discapacidad (H/M/D) Residencia Eirís (A Coruña)"
     },
+    "ilunion:b4e98f34750812a97c2c": {
+      "act_type": "oferta",
+      "content_hash": "710c026219c128b53f418d2ee9e765dde971079641712b4476f9d48965bba746",
+      "document_id": "ilunion:b4e98f34750812a97c2c",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://empleo.ilunion.com/job/Madrid-ILUNION-VidaS%C3%A9nior-Directora-Centro-de-D%C3%ADa-Madrid-consin-discapacidad-%28HMD%29-Madr/1378796557/",
+      "province": "Madrid",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "Título ILUNION VidaSénior - Director/a Centro de Día Madrid con/sin discapacidad (H/M/D) Población Madrid Fecha 30 nov 2026 Título ILUNION VidaSénior - Director/a Centro de Día Madrid con/sin discapacidad (H/M/D) Población Madrid Fecha 30 nov 2026 Título ILUNION VidaSénior - Director/a Centro de Día Madrid con/sin discapacidad (H/M/D) Población Madrid Fecha 30 nov 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
+    },
     "ilunion:b8932ca9685ce9a79188": {
       "act_type": "oferta",
       "content_hash": "733642a8f18164278f1bb01ae65eaba670fffa8965308141aaccbcf5efdc5234",
@@ -724,7 +750,7 @@
     },
     "ilunion:fcbb1669bf089b430eef": {
       "act_type": "oferta",
-      "content_hash": "59502245eab3bf4fe33a17ed1ab620eabacd81091c195c2f823cf648ef7863a2",
+      "content_hash": "44cff20dffdc87bf577a2277ee33f59c428ef245030a4cd4c35605a79c18f05a",
       "document_id": "ilunion:fcbb1669bf089b430eef",
       "eligibility": "revisar",
       "geographic_status": "distancia_pendiente",
@@ -1148,6 +1174,20 @@
       "source": "trama",
       "status": "plazo_desconocido",
       "title": "EDUCADOR/A - CENTRO DE DIA MEDIDAS JUDICIALES (RÉGIMEN MEDIO ABIERTO) – TEMPORAL Puente de Vallecas, Comunidad de Madrid 31 de diciembre de 2026 ver"
+    },
+    "trama:1164": {
+      "act_type": "oferta",
+      "content_hash": "8750fbfa61896360ec213d2568fc011df962922ef02a81fe6f16160bc1c1c1ea",
+      "document_id": "trama:1164",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1164",
+      "province": "Madrid",
+      "publication_date": "2027-01-31",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "TRABAJADOR/A SOCIAL - CENTRO DE ATENCION A LA INFANCIA. CAI 11 (BAJA MATERNIDAD) Madrid, Comunidad de Madrid 31 de enero de 2027 ver"
     },
     "trama:922": {
       "act_type": "oferta",
