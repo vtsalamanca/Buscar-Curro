@@ -237,6 +237,17 @@
       "status": "plazo_desconocido",
       "title": "PUESTO: ILUNION VidaSénior - Auxiliar de Enfermería/Ruta con/sin discapacidad (H/M/D) Centros de Día Madrid"
     },
+    "ilunion:109ffb9272eafcf8a0dc": {
+      "act_type": "oferta",
+      "content_hash": "74a121908cfab43f93db092f22b1b385fefc6aaf4af6aa2b54dbb30384ef6256",
+      "document_id": "ilunion:109ffb9272eafcf8a0dc",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
+      "official_url": "https://empleo.ilunion.com/job/C%C3%B3rdoba-ILUNION-VidaS%C3%A9nior-Personal-de-Limpieza-%28HMD%29-consin-discapacidad-Residencia-Baena-%28C%C3%B3rdoba%29-C%C3%B3rd/1378895357/",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "PUESTO: ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba)"
+    },
     "ilunion:113c5ddd1095d6e4ff47": {
       "act_type": "oferta",
       "content_hash": "27cb1d15b9b89ab08e014bcc75dac1231c75ec5f4d72ce8603c244241e5962d0",
@@ -759,6 +770,19 @@
       "status": "plazo_desconocido",
       "title": "PUESTO: ILUNION VidaSénior - Limpieza/Lavandería (H/M/D) Residencia A Coruña"
     },
+    "ilunion:fdb839f65dbe6d822bc5": {
+      "act_type": "oferta",
+      "content_hash": "3d7d38a4dacf8d1a5fe60b5ce51d0ff09e6f6f173146b57694a5d38277b630b2",
+      "document_id": "ilunion:fdb839f65dbe6d822bc5",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Toledo",
+      "official_url": "https://empleo.ilunion.com/job/Toledo-ILUNION-VidaS%C3%A9nior-Recepcionista-consin-discapacidad-%28HMD%29-Residencia-Sonseca-%28Toledo%29-Tole/1378890357/",
+      "province": "Toledo",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "Título ILUNION VidaSénior Recepcionista con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 1 dic 2026 Título ILUNION VidaSénior Recepcionista con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 1 dic 2026 Título ILUNION VidaSénior Recepcionista con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 1 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
+    },
     "ilunion:fdcde99fbeb86afaf5af": {
       "act_type": "oferta",
       "content_hash": "404a5730d1262b14831fbaa90bb0845b27dc9ad8d7a50015b057d28e23a6458b",
@@ -796,14 +820,14 @@
     },
     "jccm:30213adf401948a610ec": {
       "act_type": "bolsa",
-      "content_hash": "83ce5ddc40ae25cb14b27e63e46e9000f54d22811e9fe1eb2e743350d20f3f5c",
+      "content_hash": "771de32c7d2006f80d2447d531b669721a54d14ac9807b8967080f8275226ce4",
       "document_id": "jccm:30213adf401948a610ec",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
       "municipality": "Toledo",
       "official_url": "https://empleopublico.castillalamancha.es/bolsas/personal-laboral/grupo-iii-personal-monitor-jefatura-de-taller",
       "province": "Toledo",
-      "publication_date": "2026-11-17",
+      "publication_date": "2026-12-01",
       "source": "jccm",
       "status": "plazo_desconocido",
       "title": "Grupo III - Personal Monitor Jefatura de Taller"
