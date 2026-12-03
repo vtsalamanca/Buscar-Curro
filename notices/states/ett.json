@@ -4,63 +4,63 @@
     "queues": {
       "adecco": {
         "https://www.adecco.com/es-es/ofertas-trabajo/coordinador-a-de-transporte-escolar-y-acompanantes-20h-toledo-toledo/feff860faf43f8aa1b13e4812d309296": {
-          "checks": 8,
+          "checks": 9,
           "label": "https://www.adecco.com/es-es/ofertas-trabajo/coordinador-a-de-transporte-escolar-y-acompanantes-20h-toledo-toledo/feff860faf43f8aa1b13e4812d309296",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "error"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-a-coruna": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-barcelona": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-bilbao": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-las-palmas-de-gran-canaria": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-madrid": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-san-sebastian-donostia": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-sevilla": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-valencia": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         },
         "https://www.adecco.com/es-es/ofertas-trabajo/localizacion/trabajos-en-zaragoza": {
-          "checks": 6,
+          "checks": 7,
           "label": "Candidatos Descargar App Regístrate / Accede Encuentra trabajo Ofertas destacadas Guía salarial Blog de empleo Preguntas frecuentes Ciudades Empleo en Madrid Em",
-          "last_checked": "2026-11-25T15:42:32+00:00",
+          "last_checked": "2026-12-03T05:09:04+00:00",
           "status": "checked"
         }
       },
@@ -341,7 +341,7 @@
       "randstad": {
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-con-experiencia-pac-3026588/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-26T15:24:31+00:00",
           "status": "checked"
         },
@@ -431,7 +431,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-sanitas-3025232/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-23T16:05:22+00:00",
           "status": "checked"
         },
@@ -453,6 +453,12 @@
           "last_checked": "2026-11-27T15:11:53+00:00",
           "status": "checked"
         },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-sanitas-3028329/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
+          "status": "checked"
+        },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-toledo-3015882/": {
           "checks": 1,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (169) c",
@@ -465,10 +471,22 @@
           "last_checked": "2026-11-19T14:29:24+00:00",
           "status": "checked"
         },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-toledo-3028444/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
+          "status": "checked"
+        },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-telefonico-sector-automocion-3017383/": {
           "checks": 2,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (166) c",
           "last_checked": "2026-11-02T06:18:04+00:00",
+          "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-telefonico-sector-automocion-3028168/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/analista-financiero-3013317/": {
@@ -489,6 +507,12 @@
           "last_checked": "2026-10-19T07:01:04+00:00",
           "status": "checked"
         },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/auxiliar-administrativo-administrativa-3028436/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
+          "status": "checked"
+        },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/ayudante-carpintero-a-3014566/": {
           "checks": 1,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (157) c",
@@ -503,7 +527,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/ayudante-mecanico-a-3026543/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-26T15:24:31+00:00",
           "status": "checked"
         },
@@ -517,6 +541,12 @@
           "checks": 2,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (184) c",
           "last_checked": "2026-11-22T13:24:49+00:00",
+          "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarero-a-sala-toledo-3028182/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarero-sala-24-11-3025484/": {
@@ -569,7 +599,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carnicero-carnicera-viso-3026329/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-25T15:43:30+00:00",
           "status": "checked"
         },
@@ -593,13 +623,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-3027911/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-12-01T23:57:34+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-3027991/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-12-01T23:57:34+00:00",
           "status": "checked"
         },
@@ -641,7 +671,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-carretillera-3026500/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-26T15:24:31+00:00",
           "status": "checked"
         },
@@ -683,7 +713,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-carretillera-expediciones-3027549/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-30T17:01:29+00:00",
           "status": "checked"
         },
@@ -755,13 +785,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-o-carretillera-illescas-o-sesena-dhl-3026228/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-25T15:43:30+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-o-carretillera-illescas-o-sesena-dhl-3028105/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-12-01T23:57:34+00:00",
           "status": "checked"
         },
@@ -773,7 +803,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-o-carretillera-retractil-3028000/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-12-01T23:57:34+00:00",
           "status": "checked"
         },
@@ -797,7 +827,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-retractil-3027407/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-30T17:01:29+00:00",
           "status": "checked"
         },
@@ -833,13 +863,19 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/charcutero-charcutera-3025650/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-23T16:05:22+00:00",
+          "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/charcutero-charcutera-3028501/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/comercial-tecnico-ganaderia-3024532/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-19T14:29:24+00:00",
           "status": "checked"
         },
@@ -897,6 +933,12 @@
           "last_checked": "2026-11-08T06:02:17+00:00",
           "status": "checked"
         },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/electromecanico-a-industrial-junior-indefinido-3028367/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
+          "status": "checked"
+        },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/encargado-turno-produccion-3013334/": {
           "checks": 1,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (157) c",
@@ -929,7 +971,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/ingeniero-sat-3026458/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-26T15:24:31+00:00",
           "status": "checked"
         },
@@ -983,7 +1025,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-manipuladora-huecas-toledo-3026288/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-25T15:43:30+00:00",
           "status": "checked"
         },
@@ -1001,13 +1043,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/maquinista-seccionadora-sector-madera-mobilidario-indefinido-3026191/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-25T15:43:30+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mecanico-3025505/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-23T16:05:22+00:00",
           "status": "checked"
         },
@@ -1039,6 +1081,12 @@
           "checks": 2,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (171) c",
           "last_checked": "2026-11-16T05:22:28+00:00",
+          "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-almacen-incorporacion-inmediata-noches-3028273/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-campa-3022126/": {
@@ -1229,8 +1277,14 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-o-moza-logistica-poligono-toledo-3024867/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-20T14:06:13+00:00",
+          "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-o-moza-logistica-poligono-toledo-3028361/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-o-moza-logistica-poligono-toledo-campana-black-friday-y-navidad-3024935/": {
@@ -1241,13 +1295,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-o-moza-logistica-textil-ontigola-3025862/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-24T15:57:13+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-o-moza-preparacion-pedidos-zona-ontigola-y-aranjuez-campana-black-friday-y-navidad-3027262/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-28T14:17:41+00:00",
           "status": "checked"
         },
@@ -1289,7 +1343,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-y-o-moza-almacen-toledo-3027859/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-12-01T23:57:34+00:00",
           "status": "checked"
         },
@@ -1319,7 +1373,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operador-celula-3027804/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-12-01T23:57:34+00:00",
           "status": "checked"
         },
@@ -1337,7 +1391,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-alimentacion-3027510/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-30T17:01:29+00:00",
           "status": "checked"
         },
@@ -1361,7 +1415,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-corte-3025042/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-20T14:06:13+00:00",
           "status": "checked"
         },
@@ -1383,6 +1437,12 @@
           "last_checked": "2026-11-10T06:08:43+00:00",
           "status": "checked"
         },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-envasado-quimico-indefinido-3028274/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
+          "status": "checked"
+        },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-especialista-con-fp-3024842/": {
           "checks": 1,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
@@ -1391,7 +1451,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-gases-3025044/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-20T14:06:13+00:00",
           "status": "checked"
         },
@@ -1445,7 +1505,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-produccion-casarrubios-3026962/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-27T15:11:53+00:00",
           "status": "checked"
         },
@@ -1463,7 +1523,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-produccion-textil-contrato-directo-plantilla-3024983/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-20T14:06:13+00:00",
           "status": "checked"
         },
@@ -1499,13 +1559,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-transformacion-metalica-3025040/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-20T14:06:13+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-archivo-con-carnet-carretillero-3024877/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-20T14:06:13+00:00",
           "status": "checked"
         },
@@ -1571,13 +1631,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-operaria-almacen-con-gestion-equipos-3026595/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-26T15:24:31+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-operaria-almacen-frigorifico-3027636/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-12-01T23:57:34+00:00",
           "status": "checked"
         },
@@ -1625,7 +1685,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-operaria-especialista-3027161/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-27T15:11:53+00:00",
           "status": "checked"
         },
@@ -1639,6 +1699,12 @@
           "checks": 2,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (166) c",
           "last_checked": "2026-11-09T06:23:34+00:00",
+          "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-operaria-logistica-con-carretilla-retractil-3028511/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-operaria-montaje-estructuras-y-rocodromos-3018834/": {
@@ -1673,13 +1739,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-prensa-con-fp-indefinido-3025693/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-24T15:57:13+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-prensa-con-fp-y-ganas-aprender-turno-fijo-l-a-v-3025692/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-24T15:57:13+00:00",
           "status": "checked"
         },
@@ -1739,7 +1805,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operarios-operarias-expediciones-3025820/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-24T15:57:13+00:00",
           "status": "checked"
         },
@@ -1751,7 +1817,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operarios-operarias-logistica-3025912/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-24T15:57:13+00:00",
           "status": "checked"
         },
@@ -1765,6 +1831,12 @@
           "checks": 1,
           "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (169) c",
           "last_checked": "2026-10-25T22:53:21+00:00",
+          "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/peon-produccion-yuncos-turno-noche-3028049/": {
+          "checks": 1,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "2026-12-03T05:09:41+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/peon-sector-madera-3019055/": {
@@ -1811,7 +1883,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/preparador-o-preparadora-pedidos-dhl-ontigola-40h-fijo-tarde-3027508/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-30T17:01:29+00:00",
           "status": "checked"
         },
@@ -1829,7 +1901,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/preparador-o-preparadora-pedidos-dhl-ontigola-40h-m-t-n-3025316/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-23T16:05:22+00:00",
           "status": "checked"
         },
@@ -1871,13 +1943,13 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/preparador-pedidos-turno-fijo-tarde-3027479/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-30T17:01:29+00:00",
           "status": "checked"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/preparador-pedidos-turno-rotativo-3027480/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-30T17:01:29+00:00",
           "status": "checked"
         },
@@ -1955,7 +2027,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/repartidor-a-3026590/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-26T15:24:31+00:00",
           "status": "checked"
         },
@@ -1979,7 +2051,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/soldador-a-termoplastico-3025013/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-20T14:06:13+00:00",
           "status": "checked"
         },
@@ -1991,7 +2063,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/soldador-soldadora-3025096/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-21T13:31:41+00:00",
           "status": "checked"
         },
@@ -2033,7 +2105,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tec-mantenimiento-electromecanico-3026230/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-25T15:43:30+00:00",
           "status": "checked"
         },
@@ -2045,7 +2117,7 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tec-mantenimiento-industrial-junior-temporal-larga-duracion-3026235/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-25T15:43:30+00:00",
           "status": "checked"
         },
@@ -2129,9 +2201,15 @@
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tornero-a-cnc-indefinido-3027584/": {
           "checks": 1,
-          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (178) c",
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
           "last_checked": "2026-11-30T17:01:29+00:00",
           "status": "checked"
+        },
+        "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tornero-a-fresador-a-cnc-indefinido-3028023/": {
+          "checks": 0,
+          "label": "encuentra tu próximo trabajo. buscar por buscar ofertas ctx_page.search = { data_term : '', filters_num : 1, is_logged_in : false, } ofertas encontradas (186) c",
+          "last_checked": "",
+          "status": "pending"
         },
         "https://www.randstad.es/candidatos/ofertas-empleo/oferta/veterinario-calidad-3012682/": {
           "checks": 1,
@@ -2280,39 +2358,39 @@
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/analista-financiero": {
-          "checks": 5,
+          "checks": 6,
           "label": "Analista Financiero",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/auxiliar-administrativo-a-1": {
-          "checks": 5,
+          "checks": 6,
           "label": "Auxiliar Administrativo/a",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/auxiliar-administrativo-a-1-1": {
-          "checks": 5,
+          "checks": 6,
           "label": "Auxiliar Administrativo/a",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/auxiliar-administrativo-a-contable-1": {
-          "checks": 5,
+          "checks": 6,
           "label": "Auxiliar Administrativo/a",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/auxiliar-administrativo-a-contable-2": {
-          "checks": 5,
+          "checks": 6,
           "label": "Auxiliar Administrativo/a Contable",
-          "last_checked": "2026-11-23T16:05:05+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/auxiliar-administrativo-contable": {
-          "checks": 5,
+          "checks": 6,
           "label": "Auxiliar Administrativo Contable",
-          "last_checked": "2026-11-23T16:05:05+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/auxiliar-administrativo-contable-1": {
@@ -2761,7 +2839,7 @@
         },
         "https://agenciaempleo.tratem.com/oferta/personal-administrativo-logistica-1": {
           "checks": 0,
-          "label": "Personal Administrativo Logística",
+          "label": "Personal Administrativo Logística imprescindible manejo de SAP",
           "last_checked": "",
           "status": "prefiltered"
         },
@@ -2976,9 +3054,9 @@
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/pintores-de-obra-civil": {
-          "checks": 4,
+          "checks": 5,
           "label": "Pintores de Obra Civil en Toledo",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/posiciones-de-hornero-palista-y-carretillero": {
@@ -2988,15 +3066,15 @@
           "status": "prefiltered"
         },
         "https://agenciaempleo.tratem.com/oferta/programador-a": {
-          "checks": 4,
+          "checks": 5,
           "label": "Programador/a",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/recepcion-oficina-rutas": {
-          "checks": 4,
+          "checks": 5,
           "label": "Recepción Oficina Rutas",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/repartidor-catering": {
@@ -3012,21 +3090,21 @@
           "status": "prefiltered"
         },
         "https://agenciaempleo.tratem.com/oferta/responsable-calidad": {
-          "checks": 4,
+          "checks": 5,
           "label": "Responsable Calidad",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/responsable-fiscal-y-contable": {
-          "checks": 4,
+          "checks": 5,
           "label": "Responsable Fiscal y Contable",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/soldador": {
-          "checks": 4,
+          "checks": 5,
           "label": "Soldador",
-          "last_checked": "2026-11-22T13:24:35+00:00",
+          "last_checked": "2026-12-03T05:08:56+00:00",
           "status": "checked"
         },
         "https://agenciaempleo.tratem.com/oferta/tecnico-a-administrativo-a-1": {

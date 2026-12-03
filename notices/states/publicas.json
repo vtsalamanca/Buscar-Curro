@@ -224,6 +224,17 @@
       "status": "plazo_desconocido",
       "title": "Título Ilunion Vidasénior - Trabajador/a social (H/M/D) (Parla, Madrid) Población Madrid Fecha 12 nov 2026 Título Ilunion Vidasénior - Trabajador/a social (H/M/D) (Parla, Madrid) Población Madrid Fecha 12 nov 2026 Título Ilunion Vidasénior - Trabajador/a social (H/M/D) (Parla, Madrid) Población Madrid Fecha 12 nov 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
     },
+    "ilunion:0382fe2b8a60d4d59803": {
+      "act_type": "oferta",
+      "content_hash": "e29271f7b80980f14574ac74e6d8c1bffbd40c3f8ed5cd31a75711178ec84513",
+      "document_id": "ilunion:0382fe2b8a60d4d59803",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
+      "official_url": "https://empleo.ilunion.com/job/C%C3%B3rdoba-LUNION-VidaS%C3%A9nior-Personal-de-Limpieza-%28HMD%29-consin-discapacidad-Residencia-Baena-%28C%C3%B3rdoba%29-C%C3%B3rd/1379086157/",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "Título LUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 2 dic 2026 Título LUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 2 dic 2026 Título LUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 2 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
+    },
     "ilunion:06a1178bed3c14bfb1ee": {
       "act_type": "oferta",
       "content_hash": "7fac3aa040df5ccc4c8c97956f64d25ddaeb97bdd2416f80f21e1993b8ae0792",
@@ -236,6 +247,19 @@
       "source": "ilunion",
       "status": "plazo_desconocido",
       "title": "PUESTO: ILUNION VidaSénior - Auxiliar de Enfermería/Ruta con/sin discapacidad (H/M/D) Centros de Día Madrid"
+    },
+    "ilunion:0a681fe3a82adaa96099": {
+      "act_type": "oferta",
+      "content_hash": "903a1604182b7658d9732473c95b1ef8e93ce43d9c85dcf74d09afd0379fe7cf",
+      "document_id": "ilunion:0a681fe3a82adaa96099",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://empleo.ilunion.com/job/Madrid-ILUNION-VidaS%C3%A9nior-Psic%C3%B3logoa-consin-discapacidad-%28HMD%29-Madrid-Madr/1379074557/",
+      "province": "Madrid",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "Título ILUNION VidaSénior - Psicólogo/a con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 2 dic 2026 Título ILUNION VidaSénior - Psicólogo/a con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 2 dic 2026 Título ILUNION VidaSénior - Psicólogo/a con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 2 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
     },
     "ilunion:109ffb9272eafcf8a0dc": {
       "act_type": "oferta",
@@ -820,14 +844,14 @@
     },
     "jccm:30213adf401948a610ec": {
       "act_type": "bolsa",
-      "content_hash": "771de32c7d2006f80d2447d531b669721a54d14ac9807b8967080f8275226ce4",
+      "content_hash": "bdd4ae21ec00517306eaef49d35be2f1eedc332f4e07b25b16f117eaa404791e",
       "document_id": "jccm:30213adf401948a610ec",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
       "municipality": "Toledo",
       "official_url": "https://empleopublico.castillalamancha.es/bolsas/personal-laboral/grupo-iii-personal-monitor-jefatura-de-taller",
       "province": "Toledo",
-      "publication_date": "2026-12-01",
+      "publication_date": "2026-12-02",
       "source": "jccm",
       "status": "plazo_desconocido",
       "title": "Grupo III - Personal Monitor Jefatura de Taller"

@@ -729,6 +729,26 @@
       "source": "boe",
       "status": "plazo_desconocido",
       "title": "Anuncio de la Comunidad de Regantes Arco Sur Mar Menor sobre convocatoria de Junta."
+    },
+    "boe:BOE-B-2026-39856": {
+      "act_type": "resolucion",
+      "content_hash": "b72b008ff8bfd3df1f69f2ca23cfefad887acc85978ef5a3596d8b6386fc22cc",
+      "document_id": "boe:BOE-B-2026-39856",
+      "official_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39856",
+      "publication_date": "2026-12-02",
+      "source": "boe",
+      "status": "plazo_desconocido",
+      "title": "Extracto de la Resolución de 27 de noviembre de 2026, de la Subsecretaría del Ministerio de Educación, Formación Profesional y Deportes por la que se convocan plazas para profesorado visitante español en Estados Unidos, Canadá, Alemania y China para el curso académico 2027-2028."
+    },
+    "boe:BOE-B-2026-39857": {
+      "act_type": "resolucion",
+      "content_hash": "0fd5746da3467eca657180e225783bcff829d232daf089335266676c5b859ecc",
+      "document_id": "boe:BOE-B-2026-39857",
+      "official_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39857",
+      "publication_date": "2026-12-02",
+      "source": "boe",
+      "status": "plazo_desconocido",
+      "title": "Extracto de la Resolución de la Secretaría de Estado de Educación de 13 de noviembre de 2026, por la que se convocan los Premios Nacionales eTwinning 2027 dirigidos a profesorado de enseñanzas oficiales no universitarias"
     }
   },
   "schema_version": 1
