@@ -145,7 +145,7 @@
     },
     "aranjuez:f7a4e98a8c0f82ac4c8b": {
       "act_type": "oferta",
-      "content_hash": "0c31ca09a229c81478f665833c54d7170f70f98e63c2dcd67989cb74203a1c81",
+      "content_hash": "e464f79a8d028d9c370a7bbbe61766b9f661c801133cc82dc82d05b01942d351",
       "document_id": "aranjuez:f7a4e98a8c0f82ac4c8b",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -605,6 +605,17 @@
       "status": "plazo_desconocido",
       "title": "Título ILUNION VidaSénior - Auxiliar de enfermería con/sin discapacidad (H/M/D) Residencia (Maranchón) Población Guadalajara Fecha 8 nov 2026 Título ILUNION VidaSénior - Auxiliar de enfermería con/sin discapacidad (H/M/D) Residencia (Maranchón) Población Guadalajara Fecha 8 nov 2026 Título ILUNION VidaSénior - Auxiliar de enfermería con/sin discapacidad (H/M/D) Residencia (Maranchón) Población Guadalajara Fecha 8 nov 2026 Utilice la barra espaciadora para ver el contenido completo de la informac"
     },
+    "ilunion:80ada23b8764b247e298": {
+      "act_type": "oferta",
+      "content_hash": "4586583983755c5c11db695d440c9cafd47b180d12099dc2f20c9012a71f1942",
+      "document_id": "ilunion:80ada23b8764b247e298",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
+      "official_url": "https://empleo.ilunion.com/job/A-Coru%C3%B1a-ILUNION-VidaS%C3%A9nior-Coordinadora-Servicios-Generales-consin-discapacidad-%28HMD%29Residencia-A-Coru%C3%B1a-A-Co/1349588557/",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "PUESTO: ILUNION VidaSénior Coordinador/a Servicios Generales con/sin discapacidad (H/M/D)Residencia A Coruña"
+    },
     "ilunion:875f167a709496d58ad4": {
       "act_type": "oferta",
       "content_hash": "449a6701cabd5c4f583194ae3a9ffddeddb479702716f042666df0a34fca23ff",
@@ -620,7 +631,7 @@
     },
     "ilunion:8cc0988f38e17a6c18ea": {
       "act_type": "oferta",
-      "content_hash": "0ef386de51f3bac79b7435ecb02b64493535bd83a4ef8716d98192c1ea2d417d",
+      "content_hash": "ef7dafaa5f7a0f72d9633f0cd994a1c7a964f27508af29ced624377bf22fb49b",
       "document_id": "ilunion:8cc0988f38e17a6c18ea",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -629,7 +640,7 @@
       "province": "Toledo",
       "source": "ilunion",
       "status": "plazo_desconocido",
-      "title": "Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 5 nov 2026 Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 5 nov 2026 Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 5 nov 2026 Utilice la barra espaciadora para ver el contenido completo de la informac"
+      "title": "Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 4 dic 2026 Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 4 dic 2026 Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 4 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la informac"
     },
     "ilunion:8fcf37d7a44005c19c6e": {
       "act_type": "oferta",
@@ -669,6 +680,17 @@
       "source": "ilunion",
       "status": "plazo_desconocido",
       "title": "Título ILUNION VidaSénior - Psicología con/sin discapacidad (H/M/D) Centro de Día Leñeros (Madrid) Población Madrid Fecha 20 nov 2026 Título ILUNION VidaSénior - Psicología con/sin discapacidad (H/M/D) Centro de Día Leñeros (Madrid) Población Madrid Fecha 20 nov 2026 Título ILUNION VidaSénior - Psicología con/sin discapacidad (H/M/D) Centro de Día Leñeros (Madrid) Población Madrid Fecha 20 nov 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
+    },
+    "ilunion:ac28c4de7430a31adeaf": {
+      "act_type": "oferta",
+      "content_hash": "79fcdd7d8e63cb0a2255b4088f8b39066af6fafc6233c6b164b080ca6e7bfcaa",
+      "document_id": "ilunion:ac28c4de7430a31adeaf",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
+      "official_url": "https://empleo.ilunion.com/job/A-Coru%C3%B1a-ILUNION-VidaS%C3%A9nior-Terapeuta-Ocupacional-consin-discapacidad-%28HMD%29-Residencia-Eir%C3%ADs-%28A-Coru%C3%B1a%29-A-Co/1374021757/",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "Título ILUNION VidaSénior - Terapeuta Ocupacional con/sin discapacidad (H/M/D) Residencia Eirís (A Coruña) Población A Coruña Fecha 3 dic 2026 Título ILUNION VidaSénior - Terapeuta Ocupacional con/sin discapacidad (H/M/D) Residencia Eirís (A Coruña) Población A Coruña Fecha 3 dic 2026 Título ILUNION VidaSénior - Terapeuta Ocupacional con/sin discapacidad (H/M/D) Residencia Eirís (A Coruña) Población A Coruña Fecha 3 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la infor"
     },
     "ilunion:acee5562706c9334bdf2": {
       "act_type": "oferta",
@@ -1236,6 +1258,20 @@
       "source": "trama",
       "status": "plazo_desconocido",
       "title": "TRABAJADOR/A SOCIAL - CENTRO DE ATENCION A LA INFANCIA. CAI 11 (BAJA MATERNIDAD) Madrid, Comunidad de Madrid 31 de enero de 2027 ver"
+    },
+    "trama:1166": {
+      "act_type": "oferta",
+      "content_hash": "90b80fbfaaa939c507c97852d54d8e8a82dc96a625f535478bd888a1d6321ede",
+      "document_id": "trama:1166",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1166",
+      "province": "Madrid",
+      "publication_date": "2027-03-01",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "PSICÓLOGO/A FORENSE - programa de VSIA (especializado/a en Discapacidad Intelectual) Villaverde Bajo, Madrid, Comunidad de Madrid 01 de marzo de 2027 ver"
     },
     "trama:922": {
       "act_type": "oferta",
