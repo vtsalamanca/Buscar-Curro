@@ -1314,6 +1314,20 @@
       "status": "plazo_desconocido",
       "title": "AUXILIAR TÉCNICO/A EDUCATIVO/A - Hogar de Menores (Nocturno, 24 al 27 diciembre) Aluche, Madrid 27 de diciembre de 2026 ver"
     },
+    "trama:1169": {
+      "act_type": "oferta",
+      "content_hash": "8f513fc074f7210c16fd062040410e64590b65ced6c81b2b22b720578130c864",
+      "document_id": "trama:1169",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1169",
+      "province": "Madrid",
+      "publication_date": "2027-04-01",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "Psicólogo/a para PMORVG Paracuellos de Jarama (Baja por maternidad) Paracuellos de Jarama, Com. de Madrid 01 de abril de 2027 ver"
+    },
     "trama:922": {
       "act_type": "oferta",
       "content_hash": "8550d4cfdc7c85cedb74191c74dd56280f5758b9b9e026d7e7397b7b2fb7efbc",

@@ -1,69 +1,24 @@
 {
-  "event_count": 4,
+  "event_count": 1,
   "events": [
     {
       "act_type": "oferta",
       "deadline": null,
-      "document_hash": "e31f649e8b17b25caf4654d4525a24f71d352f68e85f762779e673ab624ad7ea",
-      "eligibility": "revisar",
-      "geographic_status": "distancia_pendiente",
-      "municipality": null,
-      "province": null,
-      "publication_date": null,
-      "source": "ilunion",
-      "title": "Título ILUNION VidaSénior - Enfermería con/sin discapacidad (H/M/D) Residencia Calasparra (Murcia) Población Murcia Fecha 8 dic 2026 Título ILUNION VidaSénior - Enfermería con/sin discapacidad (H/M/D) Residencia Calasparra (Murcia) Población Murcia Fecha 8 dic 2026 Título ILUNION VidaSénior - Enfermería con/sin discapacidad (H/M/D) Residencia Calas",
-      "type": "changed",
-      "url": "https://empleo.ilunion.com/job/Murcia-ILUNION-VidaS%C3%A9nior-Enfermer%C3%ADa-consin-discapacidad-%28HMD%29-Residencia-Calasparra-%28Murcia%29-Murc/1360047457/",
-      "verified_offer": false
-    },
-    {
-      "act_type": "oferta",
-      "deadline": null,
-      "document_hash": "9fead75dc5990b1cdbf40802c1ec7afa21fc829bde0ff6c20bbb3d475c4c4ef3",
+      "document_hash": "a6ee628488fe4b57318940c768bf26135a18de071998aae6d4e425c92d4a1cc1",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
-      "municipality": "Toledo",
-      "province": "Toledo",
-      "publication_date": null,
-      "source": "ilunion",
-      "title": "Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 8 dic 2026 Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 8 dic 2026 Título ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapa",
-      "type": "changed",
-      "url": "https://empleo.ilunion.com/job/Toledo-ILUNION-VidaS%C3%A9nior-Auxiliar-de-Enfermer%C3%ADa-consin-discapacidad-%28HMD%29-Residencia-Sonseca-%28Toledo%29-Tole/1366782157/",
-      "verified_offer": false
-    },
-    {
-      "act_type": "convocatoria",
-      "deadline": null,
-      "document_hash": "225317fc54da55ed7412a9938d74c8ab9d4240a11a7a0e46f448c9d3c1ff5eec",
-      "eligibility": null,
-      "geographic_status": null,
-      "municipality": null,
-      "province": null,
-      "publication_date": "2026-12-08",
-      "source": "boe",
-      "title": "Resolución 160/38476/2026, de 30 de noviembre, de la Jefatura de Enseñanza de la Guardia Civil, por la que se modifica la Resolución 160/38417/2026, de 6 de octubre, por la que se publica la relación de aspirantes propuestos/as para ingresar como alumnos y alumnas de la convocatoria de pruebas selectivas para el ingreso en los centros docentes de f",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "publication_date": "2027-04-01",
+      "source": "trama",
+      "title": "Psicólogo/a para PMORVG Paracuellos de Jarama (Baja por maternidad) Paracuellos de Jarama, Com. de Madrid 01 de abril de 2027 ver",
       "type": "new",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25761",
-      "verified_offer": false
-    },
-    {
-      "act_type": "convocatoria",
-      "deadline": null,
-      "document_hash": "af51f1e597abda591473252709f946b721da07609f3bd5ba08290d881e753465",
-      "eligibility": null,
-      "geographic_status": null,
-      "municipality": null,
-      "province": null,
-      "publication_date": "2026-12-08",
-      "source": "boe",
-      "title": "Resolución de 1 de diciembre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Básica de Apoyo a la Docencia y a la Investigación, para personas con discapacidad intelectual.",
-      "type": "new",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25804",
+      "url": "https://www.trama.org/empleo/oferta.php?id=1169",
       "verified_offer": false
     }
   ],
   "events_truncated": false,
-  "generated_at": "2026-12-08T16:49:16+00:00",
+  "generated_at": "2026-12-09T19:02:05+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -79,13 +34,14 @@
       "status": "ok"
     },
     {
-      "changed": 2,
+      "changed": 0,
       "initial_baseline": false,
-      "new": 0,
+      "new": 1,
       "source": "publicas",
       "source_failures": [
         "cruz_roja",
-        "empleo_clm"
+        "empleo_clm",
+        "ilunion"
       ],
       "state_preserved": true,
       "status": "partial"
@@ -93,7 +49,7 @@
     {
       "changed": 0,
       "initial_baseline": false,
-      "new": 2,
+      "new": 0,
       "source": "boe",
       "source_failures": [],
       "state_preserved": true,
