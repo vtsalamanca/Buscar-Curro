@@ -1,24 +1,69 @@
 {
-  "event_count": 1,
+  "event_count": 4,
   "events": [
     {
       "act_type": "oferta",
       "deadline": null,
-      "document_hash": "a6ee628488fe4b57318940c768bf26135a18de071998aae6d4e425c92d4a1cc1",
+      "document_hash": "a00d0917389584ff7f2ffa7ac52d724823383951147539069cafd65fc461f4f3",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
       "municipality": "Madrid",
       "province": "Madrid",
-      "publication_date": "2027-04-01",
+      "publication_date": "2026-12-31",
       "source": "trama",
-      "title": "Psicólogo/a para PMORVG Paracuellos de Jarama (Baja por maternidad) Paracuellos de Jarama, Com. de Madrid 01 de abril de 2027 ver",
+      "title": "TRABAJADORA SOCIAL. VIVIENDAS SEMIAUTONOMAS VG - SUSTITUCIÓN POR VACACIONES Madrid, Comunidad de Madrid 31 de diciembre de 2026 ver",
       "type": "new",
-      "url": "https://www.trama.org/empleo/oferta.php?id=1169",
+      "url": "https://www.trama.org/empleo/oferta.php?id=1170",
+      "verified_offer": false
+    },
+    {
+      "act_type": "oferta",
+      "deadline": null,
+      "document_hash": "59084154b04ad87b34af53c3ccc98ed27df88e3f0a7116190cc324fe002ab896",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "publication_date": "2027-01-07",
+      "source": "trama",
+      "title": "PSICÓLOGO/A MEDIADOR/A FAMILIAR - SUSTITUCIÓN VACACIONES ALCORCÓN, COMUNIDAD DE MADRID 07 de enero de 2027 ver",
+      "type": "new",
+      "url": "https://www.trama.org/empleo/oferta.php?id=1171",
+      "verified_offer": false
+    },
+    {
+      "act_type": "oferta",
+      "deadline": null,
+      "document_hash": "b7d43812e016d5c5486a15dd24321608622b3cf2cd6393f97e86798cbccb2e14",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "publication_date": "2027-02-28",
+      "source": "trama",
+      "title": "PSICÓLOGO/A COLEGIADO/A - distrito HORTALEZA (del 11/01/27 al 28/02/27) distrito Hortaleza, Madrid 28 de febrero de 2027 ver",
+      "type": "new",
+      "url": "https://www.trama.org/empleo/oferta.php?id=1174",
+      "verified_offer": false
+    },
+    {
+      "act_type": "oferta",
+      "deadline": null,
+      "document_hash": "7d657535bf22856e055e8eb919c4e29b7d07d46cb2dd09aa9ef9ace5e5664890",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Aranjuez",
+      "province": "Madrid",
+      "publication_date": null,
+      "source": "aranjuez",
+      "title": "TRABAJADOR SOCIAL",
+      "type": "changed",
+      "url": "https://www.aranjuez.es/transparencia/empleo-publico/trabajador-social/",
       "verified_offer": false
     }
   ],
   "events_truncated": false,
-  "generated_at": "2026-12-09T19:02:05+00:00",
+  "generated_at": "2026-12-10T20:57:21+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -29,14 +74,16 @@
       "initial_baseline": false,
       "new": 0,
       "source": "ett",
-      "source_failures": [],
+      "source_failures": [
+        "adecco"
+      ],
       "state_preserved": true,
-      "status": "ok"
+      "status": "partial"
     },
     {
-      "changed": 0,
+      "changed": 1,
       "initial_baseline": false,
-      "new": 1,
+      "new": 3,
       "source": "publicas",
       "source_failures": [
         "cruz_roja",

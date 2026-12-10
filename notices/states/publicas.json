@@ -145,7 +145,7 @@
     },
     "aranjuez:f7a4e98a8c0f82ac4c8b": {
       "act_type": "oferta",
-      "content_hash": "e464f79a8d028d9c370a7bbbe61766b9f661c801133cc82dc82d05b01942d351",
+      "content_hash": "44086b48e4dff195e8e174174ee800d23a6894906f7485c94843aa013df0c5b3",
       "document_id": "aranjuez:f7a4e98a8c0f82ac4c8b",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -1327,6 +1327,48 @@
       "source": "trama",
       "status": "plazo_desconocido",
       "title": "Psicólogo/a para PMORVG Paracuellos de Jarama (Baja por maternidad) Paracuellos de Jarama, Com. de Madrid 01 de abril de 2027 ver"
+    },
+    "trama:1170": {
+      "act_type": "oferta",
+      "content_hash": "dc31e54843ad7923b1d9b6797ae6e449f2bbf239ebd0f19752bb1f044e198fec",
+      "document_id": "trama:1170",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1170",
+      "province": "Madrid",
+      "publication_date": "2026-12-31",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "TRABAJADORA SOCIAL. VIVIENDAS SEMIAUTONOMAS VG - SUSTITUCIÓN POR VACACIONES Madrid, Comunidad de Madrid 31 de diciembre de 2026 ver"
+    },
+    "trama:1171": {
+      "act_type": "oferta",
+      "content_hash": "e013198140cb2aa4a056a4c2d031cc27deb57f11b1cc6cdf3dfcc7ca14ff2cd1",
+      "document_id": "trama:1171",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1171",
+      "province": "Madrid",
+      "publication_date": "2027-01-07",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "PSICÓLOGO/A MEDIADOR/A FAMILIAR - SUSTITUCIÓN VACACIONES ALCORCÓN, COMUNIDAD DE MADRID 07 de enero de 2027 ver"
+    },
+    "trama:1174": {
+      "act_type": "oferta",
+      "content_hash": "8e65a5ca03bd13ef65dc7346f5b2ea1f9913672bdf387e592aa801d06de9c042",
+      "document_id": "trama:1174",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1174",
+      "province": "Madrid",
+      "publication_date": "2027-02-28",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "PSICÓLOGO/A COLEGIADO/A - distrito HORTALEZA (del 11/01/27 al 28/02/27) distrito Hortaleza, Madrid 28 de febrero de 2027 ver"
     },
     "trama:922": {
       "act_type": "oferta",
