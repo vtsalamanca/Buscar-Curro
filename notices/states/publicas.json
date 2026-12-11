@@ -644,7 +644,7 @@
     },
     "ilunion:8fcf37d7a44005c19c6e": {
       "act_type": "oferta",
-      "content_hash": "c648a087669d52d433bd53cdf617fceacdf257b1fe27a0b99badd6560d863dd3",
+      "content_hash": "c4fd5e5a40e0d1e372930e782b041379c81b1218ebaa7aa308bf958480673d91",
       "document_id": "ilunion:8fcf37d7a44005c19c6e",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -653,7 +653,7 @@
       "province": "Madrid",
       "source": "ilunion",
       "status": "plazo_desconocido",
-      "title": "Título ILUNION VidaSénior - Dirección Centro de Día Respiro Familiar con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 11 nov 2026 Título ILUNION VidaSénior - Dirección Centro de Día Respiro Familiar con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 11 nov 2026 Título ILUNION VidaSénior - Dirección Centro de Día Respiro Familiar con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 11 nov 2026 Utilice la barra espaciadora para ver el contenido completo de la información de"
+      "title": "Título ILUNION VidaSénior - Dirección Centro de Día Respiro Familiar con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 10 dic 2026 Título ILUNION VidaSénior - Dirección Centro de Día Respiro Familiar con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 10 dic 2026 Título ILUNION VidaSénior - Dirección Centro de Día Respiro Familiar con/sin discapacidad (H/M/D) Madrid Población Madrid Fecha 10 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información de"
     },
     "ilunion:967212c7ddf4a540b8e6": {
       "act_type": "oferta",
@@ -839,6 +839,18 @@
       "source": "ilunion",
       "status": "plazo_desconocido",
       "title": "PUESTO: ILUNION VidaSénior Médico (H/M/D) (La Solana, Ciudad Real)"
+    },
+    "jccm:2023-2024": {
+      "act_type": "oferta",
+      "content_hash": "a759a5b3ad76d756b2837a76fed75b8e768c6b0625cf10917b975aad2bacf49c",
+      "document_id": "jccm:2023-2024",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
+      "official_url": "https://empleopublico.castillalamancha.es/procesos-selectivos/cerrados/turno-libre/2023-2024-grupo-iii-tecespecialista-en-jardin-de-infancia",
+      "province": "Castilla-La Mancha",
+      "source": "jccm",
+      "status": "plazo_desconocido",
+      "title": "2023-2024 - Grupo III - Tec.Especialista en Jardín de Infancia - Turno Libre"
     },
     "jccm:2025-2026": {
       "act_type": "oferta",
