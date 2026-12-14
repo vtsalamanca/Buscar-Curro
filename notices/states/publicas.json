@@ -274,7 +274,7 @@
     },
     "ilunion:113c5ddd1095d6e4ff47": {
       "act_type": "oferta",
-      "content_hash": "27cb1d15b9b89ab08e014bcc75dac1231c75ec5f4d72ce8603c244241e5962d0",
+      "content_hash": "9be7901088e42458715fb908448e25073714e7948552e109f581350004e8502d",
       "document_id": "ilunion:113c5ddd1095d6e4ff47",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -283,7 +283,7 @@
       "province": "Toledo",
       "source": "ilunion",
       "status": "plazo_desconocido",
-      "title": "Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 15 nov 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 15 nov 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 15 nov 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
+      "title": "Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
     },
     "ilunion:176fae674d4ffc149118": {
       "act_type": "oferta",
@@ -853,16 +853,18 @@
       "title": "2023-2024 - Grupo III - Tec.Especialista en Jardín de Infancia - Turno Libre"
     },
     "jccm:2025-2026": {
-      "act_type": "oferta",
-      "content_hash": "e2e19f7690196e2ee4a070571cc5ded1fecad9373d5d762ef7d3898951c6a83c",
+      "act_type": "bolsa",
+      "content_hash": "7e6c31e2f32dd871125be417975a701e55b9a0519349438369f46e4461dcf37b",
       "document_id": "jccm:2025-2026",
-      "eligibility": "revisar",
-      "geographic_status": "distancia_pendiente",
-      "official_url": "https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-grupo-iii-personal-monitor-jefatura-de-taller",
-      "province": "Castilla-La Mancha",
+      "eligibility": "apta_probable",
+      "geographic_status": "dentro_80km",
+      "municipality": "Toledo",
+      "official_url": "https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-grupo-iii-personal-tecnico-superior-en-educacion",
+      "province": "Toledo",
+      "publication_date": "2026-12-14",
       "source": "jccm",
       "status": "plazo_desconocido",
-      "title": "2025-2026 - Grupo III - Personal Monitor Jefatura de Taller - Turno Libre"
+      "title": "2025-2026 - Grupo III - Personal Técnico Superior en Educación Infantil - Turno Libre"
     },
     "jccm:2b4f1a8f5cf0ba6e9503": {
       "act_type": "oferta",

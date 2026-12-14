@@ -1,8 +1,39 @@
 {
-  "event_count": 0,
-  "events": [],
+  "event_count": 2,
+  "events": [
+    {
+      "act_type": "oferta",
+      "deadline": null,
+      "document_hash": "fe7a7fa7f373886515c14d5c2759bdad9455a05ff3f7fde162c293c2ef5663a2",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Toledo",
+      "province": "Toledo",
+      "publication_date": null,
+      "source": "ilunion",
+      "title": "Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residenc",
+      "type": "changed",
+      "url": "https://empleo.ilunion.com/job/Toledo-ILUNION-VidaS%C3%A9nior-Fisioterapeuta-consin-discapacidad-%28HMD%29-Residencia-Sonseca-%28Toledo%29-Tole/1367334557/",
+      "verified_offer": false
+    },
+    {
+      "act_type": "bolsa",
+      "deadline": null,
+      "document_hash": "b07c64e7dec4bc986a486eaa0acbc2cad7e0d1af1ff4d57bb8bc6b388ac2ad1c",
+      "eligibility": "apta_probable",
+      "geographic_status": "dentro_80km",
+      "municipality": "Toledo",
+      "province": "Toledo",
+      "publication_date": "2026-12-14",
+      "source": "jccm",
+      "title": "2025-2026 - Grupo III - Personal Técnico Superior en Educación Infantil - Turno Libre",
+      "type": "changed",
+      "url": "https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-grupo-iii-personal-tecnico-superior-en-educacion",
+      "verified_offer": false
+    }
+  ],
   "events_truncated": false,
-  "generated_at": "2026-12-13T19:59:35+00:00",
+  "generated_at": "2026-12-14T22:49:31+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -18,25 +49,24 @@
       "status": "ok"
     },
     {
-      "changed": 0,
+      "changed": 2,
       "initial_baseline": false,
       "new": 0,
       "source": "publicas",
       "source_failures": [
+        "boe",
         "cruz_roja",
-        "empleo_clm"
+        "empleo_clm",
+        "trama"
       ],
       "state_preserved": true,
       "status": "partial"
     },
     {
-      "changed": 0,
-      "initial_baseline": false,
-      "new": 0,
+      "exit_code": 2,
       "source": "boe",
-      "source_failures": [],
       "state_preserved": true,
-      "status": "ok"
+      "status": "failed"
     },
     {
       "changed": 0,
