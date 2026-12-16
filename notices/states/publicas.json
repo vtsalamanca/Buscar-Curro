@@ -753,6 +753,19 @@
       "status": "plazo_desconocido",
       "title": "PUESTO: ILUNION VidaSénior - Enfermería (H/M/D) Residencia Maranchón (Guadalajara)"
     },
+    "ilunion:dcd4a5e4d64bc94376f8": {
+      "act_type": "oferta",
+      "content_hash": "9e547dde6e83f2d9e1b4f513ec528f435511fbc47c79613215ec3a4b5e51e4b6",
+      "document_id": "ilunion:dcd4a5e4d64bc94376f8",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://empleo.ilunion.com/job/Madrid-ILUNION-VidaS%C3%A9nior-Auxiliar-de-Ruta-consin-discapacidad-%28HMD%29-CD-Acuario-%28Madrid%29-Madr/1380334257/",
+      "province": "Madrid",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "PUESTO: ILUNION VidaSénior - Auxiliar de Ruta con/sin discapacidad (H/M/D) CD Acuario (Madrid)"
+    },
     "ilunion:df14e25ccc0aaa9962e4": {
       "act_type": "oferta",
       "content_hash": "03bde1a1a0e9e0f4d740967af1090f446e20fb5977cbea76b7a01858869fa226",
@@ -778,6 +791,19 @@
       "source": "ilunion",
       "status": "plazo_desconocido",
       "title": "PUESTO: ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) CD Almorox (Madrid)"
+    },
+    "ilunion:f08f548e3a471356b8be": {
+      "act_type": "oferta",
+      "content_hash": "3e092b35a3cbbf2f6abe1fa1defb4ef3391695f8b405b1cdb0e762a123cdb94f",
+      "document_id": "ilunion:f08f548e3a471356b8be",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Toledo",
+      "official_url": "https://empleo.ilunion.com/job/Toledo-ILUNION-VidaS%C3%A9niorGerocultora-%28HMD%29-consin-discapacidad-Residencia-Sonseca-%28Toledo%29-Tole/1380287657/",
+      "province": "Toledo",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "Título ILUNION VidaSéniorGerocultor/a (H/M/D) con/sin discapacidad Residencia Sonseca (Toledo) Población Toledo Fecha 16 dic 2026 Título ILUNION VidaSéniorGerocultor/a (H/M/D) con/sin discapacidad Residencia Sonseca (Toledo) Población Toledo Fecha 16 dic 2026 Título ILUNION VidaSéniorGerocultor/a (H/M/D) con/sin discapacidad Residencia Sonseca (Toledo) Población Toledo Fecha 16 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
     },
     "ilunion:f23a58f1d50195c2b85b": {
       "act_type": "oferta",
