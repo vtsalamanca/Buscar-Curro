@@ -313,7 +313,7 @@
     },
     "ilunion:2182339f0c577413e57a": {
       "act_type": "oferta",
-      "content_hash": "97b5b1b9d1e0fd56e5389694d51d3a7db067fe959ddd12af759a356742b37c80",
+      "content_hash": "8d4140905fb1f05b5822fbc078814fe60cfc114c9620b35f47be1aa355676426",
       "document_id": "ilunion:2182339f0c577413e57a",
       "eligibility": "revisar",
       "geographic_status": "distancia_pendiente",
@@ -853,15 +853,13 @@
       "title": "2023-2024 - Grupo III - Tec.Especialista en Jardín de Infancia - Turno Libre"
     },
     "jccm:2025-2026": {
-      "act_type": "bolsa",
-      "content_hash": "7e6c31e2f32dd871125be417975a701e55b9a0519349438369f46e4461dcf37b",
+      "act_type": "oferta",
+      "content_hash": "945f762215d4aec50b8adec9236e156bdc7d2f650bd070aba9eb1f6604cf0765",
       "document_id": "jccm:2025-2026",
-      "eligibility": "apta_probable",
-      "geographic_status": "dentro_80km",
-      "municipality": "Toledo",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
       "official_url": "https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-grupo-iii-personal-tecnico-superior-en-educacion",
-      "province": "Toledo",
-      "publication_date": "2026-12-14",
+      "province": "Castilla-La Mancha",
       "source": "jccm",
       "status": "plazo_desconocido",
       "title": "2025-2026 - Grupo III - Personal Técnico Superior en Educación Infantil - Turno Libre"
@@ -891,13 +889,15 @@
       "title": "Grupo III - Personal Monitor Jefatura de Taller"
     },
     "jccm:862d18d10d9c41fced18": {
-      "act_type": "oferta",
-      "content_hash": "3efa896f2c9f493c91aaa351ab137964f7512a9f608fb4d678fde2ca8d2f9a21",
+      "act_type": "bolsa",
+      "content_hash": "f869b592b5bbd44c22ab9387d784ac353b550d3147391a934ab5b9ad490a337c",
       "document_id": "jccm:862d18d10d9c41fced18",
-      "eligibility": "revisar",
-      "geographic_status": "distancia_pendiente",
+      "eligibility": "apta_probable",
+      "geographic_status": "dentro_80km",
+      "municipality": "Toledo",
       "official_url": "https://empleopublico.castillalamancha.es/bolsas/personal-laboral/grupo-iii-personal-tecnico-superior-en-educacion-infantil",
-      "province": "Castilla-La Mancha",
+      "province": "Toledo",
+      "publication_date": "2026-12-15",
       "source": "jccm",
       "status": "plazo_desconocido",
       "title": "Grupo III - Personal Técnico Superior en Educación Infantil"
@@ -932,14 +932,14 @@
     },
     "jccm:d647fc6c13c7cf99ceb7": {
       "act_type": "bolsa",
-      "content_hash": "b3f9622cff91ba39ceca648cea911ecaa358c407ff92ab4e27bfca7b758526e8",
+      "content_hash": "f3c416124f51b9d72a8a4573fae59b0d991aeb35298cb43c56119e577a04af00",
       "document_id": "jccm:d647fc6c13c7cf99ceb7",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
       "municipality": "Toledo",
       "official_url": "https://empleopublico.castillalamancha.es/bolsas/personal-laboral/grupo-iii-auxiliar-tecnico-educativo",
       "province": "Toledo",
-      "publication_date": "2026-11-17",
+      "publication_date": "2026-12-15",
       "source": "jccm",
       "status": "plazo_desconocido",
       "title": "Grupo III - Auxiliar Técnico Educativo"
