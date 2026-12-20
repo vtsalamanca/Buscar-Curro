@@ -1,24 +1,8 @@
 {
-  "event_count": 1,
-  "events": [
-    {
-      "act_type": "convocatoria",
-      "deadline": null,
-      "document_hash": "0e2ebbe0023d41a73874aa93bbc53de065546a8fa5319961df08eb749b80b9b3",
-      "eligibility": null,
-      "geographic_status": null,
-      "municipality": null,
-      "province": null,
-      "publication_date": "2026-12-19",
-      "source": "boe",
-      "title": "Resolución de 14 de diciembre de 2026, del Consejo Insular de Menorca (Illes Balears), referente a la convocatoria para proveer varias plazas.",
-      "type": "new",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26607",
-      "verified_offer": false
-    }
-  ],
+  "event_count": 0,
+  "events": [],
   "events_truncated": false,
-  "generated_at": "2026-12-19T10:50:10+00:00",
+  "generated_at": "2026-12-20T10:53:38+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -39,10 +23,8 @@
       "new": 0,
       "source": "publicas",
       "source_failures": [
-        "bop_toledo",
         "cruz_roja",
-        "empleo_clm",
-        "trama"
+        "empleo_clm"
       ],
       "state_preserved": true,
       "status": "partial"
@@ -50,7 +32,7 @@
     {
       "changed": 0,
       "initial_baseline": false,
-      "new": 1,
+      "new": 0,
       "source": "boe",
       "source_failures": [],
       "state_preserved": true,
