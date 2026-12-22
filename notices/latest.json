@@ -1,54 +1,24 @@
 {
-  "event_count": 3,
+  "event_count": 1,
   "events": [
-    {
-      "act_type": "oferta",
-      "deadline": null,
-      "document_hash": "6b35f5b330e2b956b7b45e9bf170ddf30b4cf04d88d32e7ffc09d2bbd11ae12b",
-      "eligibility": "datos_insuficientes",
-      "geographic_status": "dentro_80km",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "publication_date": null,
-      "source": "ilunion",
-      "title": "PUESTO: ILUNION VidaSénior - Auxiliar de Enfermería con/sin discapacidad (H/M/D) CD Leñeros (Madrid)",
-      "type": "changed",
-      "url": "https://empleo.ilunion.com/job/Madrid-ILUNION-VidaS%C3%A9nior-Auxiliar-de-Enfermer%C3%ADa-consin-discapacidad-%28HMD%29-CD-Le%C3%B1eros-%28Madrid%29-Madr/1375496957/",
-      "verified_offer": false
-    },
-    {
-      "act_type": "oferta",
-      "deadline": null,
-      "document_hash": "647cad8c4bfb3fcbe7042deccfcd2d54ee51633bf026fc26116203e6040b25c4",
-      "eligibility": "datos_insuficientes",
-      "geographic_status": "dentro_80km",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "publication_date": null,
-      "source": "ilunion",
-      "title": "Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Parla (Madrid) Población Madrid Fecha 21 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Parla (Madrid) Población Madrid Fecha 21 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia P",
-      "type": "changed",
-      "url": "https://empleo.ilunion.com/job/Madrid-ILUNION-VidaS%C3%A9nior-Fisioterapeuta-consin-discapacidad-%28HMD%29-Residencia-Parla-%28Madrid%29-Madr/1373164357/",
-      "verified_offer": false
-    },
     {
       "act_type": "adjudicacion",
       "deadline": null,
-      "document_hash": "14ba67f33ad016e4000af2341fddf3a18a80e4aa940dfe92de4aad6bb5c81090",
+      "document_hash": "4fbe6e1661ff94767bbfe5b52baa2d6841fe55250651f801937c37c5890467a5",
       "eligibility": null,
       "geographic_status": null,
       "municipality": null,
-      "province": null,
-      "publication_date": "2026-12-21",
-      "source": "boe",
-      "title": "Orden EFD/1373/2026, de 10 de diciembre, por la que se dispone el cese y el nombramiento de miembros del Consejo Escolar del Estado por el grupo de representantes de las organizaciones empresariales.",
+      "province": "Castilla-La Mancha",
+      "publication_date": "2026-12-22",
+      "source": "docm",
+      "title": "Nombramientos. Resolución de 09/12/2026 , de la Consejería de Educación, Cultura y Deportes, por la que se nombra a doña Juana Estíbaliz García Sánchez, como consejera suplente del Consejo Escolar de Castilla-La Mancha. [NID 2026/8985]",
       "type": "new",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26671",
+      "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/22/pdf/2026_8985.pdf&tipo=rutaDocm",
       "verified_offer": false
     }
   ],
   "events_truncated": false,
-  "generated_at": "2026-12-21T13:06:59+00:00",
+  "generated_at": "2026-12-22T12:46:19+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -64,30 +34,29 @@
       "status": "ok"
     },
     {
-      "changed": 2,
+      "changed": 0,
       "initial_baseline": false,
       "new": 0,
       "source": "publicas",
       "source_failures": [
+        "boe",
         "cruz_roja",
-        "empleo_clm"
+        "empleo_clm",
+        "trama"
       ],
       "state_preserved": true,
       "status": "partial"
     },
     {
-      "changed": 0,
-      "initial_baseline": false,
-      "new": 1,
+      "exit_code": 2,
       "source": "boe",
-      "source_failures": [],
       "state_preserved": true,
-      "status": "ok"
+      "status": "failed"
     },
     {
       "changed": 0,
       "initial_baseline": false,
-      "new": 0,
+      "new": 1,
       "source": "docm",
       "source_failures": [],
       "state_preserved": true,
