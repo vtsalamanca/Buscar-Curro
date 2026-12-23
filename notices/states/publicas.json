@@ -507,7 +507,7 @@
     },
     "ilunion:6c010b39d41f2d911fbd": {
       "act_type": "oferta",
-      "content_hash": "d8340851c5c1bcefbe0ae351883606b39b0460f959708c462b139b60bdab3ea2",
+      "content_hash": "1736e12290fd1b56ded6dc25dded530fc54f9ec0fab2737848d5de5921f9eee1",
       "document_id": "ilunion:6c010b39d41f2d911fbd",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -1505,6 +1505,34 @@
       "source": "trama",
       "status": "plazo_desconocido",
       "title": "EDUCADOR/A SOCIAL | Parla (temporal 9 meses aprox) PARLA, COMUNIDAD DE MADRID 01 de septiembre de 2027 ver"
+    },
+    "trama:1184": {
+      "act_type": "oferta",
+      "content_hash": "3527252d9b987d62b7abece77f051316ff0cf18cd3342f31bb748f3935427427",
+      "document_id": "trama:1184",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1184",
+      "province": "Madrid",
+      "publication_date": "2026-01-31",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "PSICÓLOGO/A GENERAL SANITARIO/A – MEDIDAS JUDICIALES EN MEDIO ABIERTO MADRID 31 de enero de 2026 ver"
+    },
+    "trama:1185": {
+      "act_type": "oferta",
+      "content_hash": "fb96e706413e8eeafe2038770538b784ccdc83490110e1fa54d4ba4a8a9e3584",
+      "document_id": "trama:1185",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://www.trama.org/empleo/oferta.php?id=1185",
+      "province": "Madrid",
+      "publication_date": "2027-01-31",
+      "source": "trama",
+      "status": "plazo_desconocido",
+      "title": "PSICÓLOGO/A SANITARIO/A – MEDIDAS JUDICIALES EN MEDIO ABIERTO Sustitución MADRID 31 de enero de 2027 ver"
     },
     "trama:922": {
       "act_type": "oferta",
