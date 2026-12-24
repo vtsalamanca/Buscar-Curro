@@ -720,7 +720,7 @@
     },
     "ilunion:b167cd139c7982841518": {
       "act_type": "oferta",
-      "content_hash": "e94f166252481099cf4437f902219a24cf811af1307c08472f4c4cb627e31768",
+      "content_hash": "b153a089a5fc1499e16ab39188f4d13eefe6cfbd28fd2b245f92f92b6e1ac13d",
       "document_id": "ilunion:b167cd139c7982841518",
       "eligibility": "revisar",
       "geographic_status": "distancia_pendiente",
@@ -1216,7 +1216,7 @@
     },
     "trama:1147": {
       "act_type": "correccion",
-      "content_hash": "47c1254d3013ad6fbc61d4688f5acee8330d45ab2eadd0365d25e1c82fd72f2d",
+      "content_hash": "655347ed2d1eb09dc50955380840a18b8b7b21fa54ee0626846100d0a1395543",
       "deadline": "2026-12-31",
       "document_id": "trama:1147",
       "eligibility": "apta_probable",
