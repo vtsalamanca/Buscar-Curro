@@ -1,54 +1,24 @@
 {
-  "event_count": 3,
+  "event_count": 1,
   "events": [
     {
-      "act_type": "oferta",
+      "act_type": "resolucion",
       "deadline": null,
-      "document_hash": "d779acdf0a4f3efaa09d761ada3c08c5fddd0af17aa8eb42e8aaa0c94ca237e2",
-      "eligibility": "revisar",
-      "geographic_status": "distancia_pendiente",
-      "municipality": null,
-      "province": null,
-      "publication_date": null,
-      "source": "ilunion",
-      "title": "PUESTO: ILUNION VidaSénior - Limpieza con/sin discapacidad (H/M/D) Residencia Eirís (A Coruña)",
-      "type": "changed",
-      "url": "https://empleo.ilunion.com/job/A-Coru%C3%B1a-ILUNION-VidaS%C3%A9nior-Limpieza-consin-discapacidad-%28HMD%29-Residencia-Eir%C3%ADs-%28A-Coru%C3%B1a%29-A-Co/1378433757/",
-      "verified_offer": false
-    },
-    {
-      "act_type": "correccion",
-      "deadline": "2026-12-31",
-      "document_hash": "14842174dc15d32b623373d17d485a34fdfb3643e8b26684e7cec62d9f0d436f",
-      "eligibility": "apta_probable",
-      "geographic_status": "dentro_80km",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "publication_date": "2026-12-31",
-      "source": "trama",
-      "title": "Ver oferta",
-      "type": "changed",
-      "url": "https://www.trama.org/empleo/oferta.php?id=1147",
-      "verified_offer": false
-    },
-    {
-      "act_type": "convocatoria",
-      "deadline": null,
-      "document_hash": "69b16c85e91903a2febd0be7ddb1bbd0adf715a02638e858fe96c8f65264f3f8",
+      "document_hash": "d56ce8b41cd82fdd4a1553736550ad26edf873d8f4c394dfb6469cb879199a80",
       "eligibility": null,
       "geographic_status": null,
       "municipality": null,
       "province": null,
-      "publication_date": "2026-12-24",
+      "publication_date": "2026-12-25",
       "source": "boe",
-      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 18 de diciembre de 2026, por la que se convoca proceso selectivo para acceso al Cuerpo de Catedráticos de Enseñanza Secundaria para plazas del ámbito de gestión territorial del Ministerio de Educación, Formación Profesional y Deportes.",
+      "title": "Resolución 452/38495/2026, de 11 de diciembre, de la Subsecretaría, por la que se modifica la Resolución 452/38402/2026, de 25 de septiembre, de la Subsecretaría, por la que se convoca proceso de selección para el ingreso en los centros docentes militares de formación para la adquisición de la condición de reservista voluntario de las Fuerzas Armad",
       "type": "new",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27054",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27157",
       "verified_offer": false
     }
   ],
   "events_truncated": false,
-  "generated_at": "2026-12-24T12:33:28+00:00",
+  "generated_at": "2026-12-25T12:19:33+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -59,12 +29,14 @@
       "initial_baseline": false,
       "new": 0,
       "source": "ett",
-      "source_failures": [],
+      "source_failures": [
+        "adecco"
+      ],
       "state_preserved": true,
-      "status": "ok"
+      "status": "partial"
     },
     {
-      "changed": 2,
+      "changed": 0,
       "initial_baseline": false,
       "new": 0,
       "source": "publicas",
