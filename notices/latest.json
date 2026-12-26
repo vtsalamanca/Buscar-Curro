@@ -2,23 +2,23 @@
   "event_count": 1,
   "events": [
     {
-      "act_type": "resolucion",
-      "deadline": null,
-      "document_hash": "d56ce8b41cd82fdd4a1553736550ad26edf873d8f4c394dfb6469cb879199a80",
-      "eligibility": null,
-      "geographic_status": null,
-      "municipality": null,
-      "province": null,
-      "publication_date": "2026-12-25",
-      "source": "boe",
-      "title": "Resolución 452/38495/2026, de 11 de diciembre, de la Subsecretaría, por la que se modifica la Resolución 452/38402/2026, de 25 de septiembre, de la Subsecretaría, por la que se convoca proceso de selección para el ingreso en los centros docentes militares de formación para la adquisición de la condición de reservista voluntario de las Fuerzas Armad",
+      "act_type": "oferta",
+      "deadline": "2027-01-11",
+      "document_hash": "952cd74428fc4228fa08ec1ed6ca738b8576dd4c1d032d4afdd5c1eb7d096046",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Lominchar",
+      "province": "Toledo",
+      "publication_date": "2026-12-11",
+      "source": "randstad",
+      "title": "Operario/Operaria Avícola",
       "type": "new",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27157",
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-operaria-avicola-3030742/",
       "verified_offer": false
     }
   ],
   "events_truncated": false,
-  "generated_at": "2026-12-25T12:19:33+00:00",
+  "generated_at": "2026-12-26T11:44:33+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -27,13 +27,11 @@
     {
       "changed": 0,
       "initial_baseline": false,
-      "new": 0,
+      "new": 1,
       "source": "ett",
-      "source_failures": [
-        "adecco"
-      ],
+      "source_failures": [],
       "state_preserved": true,
-      "status": "partial"
+      "status": "ok"
     },
     {
       "changed": 0,
@@ -50,7 +48,7 @@
     {
       "changed": 0,
       "initial_baseline": false,
-      "new": 1,
+      "new": 0,
       "source": "boe",
       "source_failures": [],
       "state_preserved": true,
