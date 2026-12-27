@@ -1,24 +1,8 @@
 {
-  "event_count": 1,
-  "events": [
-    {
-      "act_type": "oferta",
-      "deadline": "2027-01-11",
-      "document_hash": "952cd74428fc4228fa08ec1ed6ca738b8576dd4c1d032d4afdd5c1eb7d096046",
-      "eligibility": "datos_insuficientes",
-      "geographic_status": "dentro_80km",
-      "municipality": "Lominchar",
-      "province": "Toledo",
-      "publication_date": "2026-12-11",
-      "source": "randstad",
-      "title": "Operario/Operaria Avícola",
-      "type": "new",
-      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-operaria-avicola-3030742/",
-      "verified_offer": false
-    }
-  ],
+  "event_count": 0,
+  "events": [],
   "events_truncated": false,
-  "generated_at": "2026-12-26T11:44:33+00:00",
+  "generated_at": "2026-12-27T11:51:41+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -27,7 +11,7 @@
     {
       "changed": 0,
       "initial_baseline": false,
-      "new": 1,
+      "new": 0,
       "source": "ett",
       "source_failures": [],
       "state_preserved": true,
@@ -39,20 +23,19 @@
       "new": 0,
       "source": "publicas",
       "source_failures": [
+        "boe",
         "cruz_roja",
-        "empleo_clm"
+        "empleo_clm",
+        "trama"
       ],
       "state_preserved": true,
       "status": "partial"
     },
     {
-      "changed": 0,
-      "initial_baseline": false,
-      "new": 0,
+      "exit_code": 2,
       "source": "boe",
-      "source_failures": [],
       "state_preserved": true,
-      "status": "ok"
+      "status": "failed"
     },
     {
       "changed": 0,
