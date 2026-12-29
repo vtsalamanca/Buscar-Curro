@@ -145,7 +145,7 @@
     },
     "aranjuez:f7a4e98a8c0f82ac4c8b": {
       "act_type": "oferta",
-      "content_hash": "44086b48e4dff195e8e174174ee800d23a6894906f7485c94843aa013df0c5b3",
+      "content_hash": "671c45e2b4863a4a40808d71ff5928f17e029ea933201f1110e2b59ffca65197",
       "document_id": "aranjuez:f7a4e98a8c0f82ac4c8b",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -423,6 +423,30 @@
       "source": "ilunion",
       "status": "plazo_desconocido",
       "title": "Título ILUNION VidaSénior - Limpieza con/sin discapacidad (H/M/D) - Residencia Parla (Madrid) Población Madrid Fecha 17 dic 2026 Título ILUNION VidaSénior - Limpieza con/sin discapacidad (H/M/D) - Residencia Parla (Madrid) Población Madrid Fecha 17 dic 2026 Título ILUNION VidaSénior - Limpieza con/sin discapacidad (H/M/D) - Residencia Parla (Madrid) Población Madrid Fecha 17 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
+    },
+    "ilunion:467794515244d0f26429": {
+      "act_type": "oferta",
+      "content_hash": "50986a3af20025d126499a485bf32f26c53a6b877c3ee40551aacbb38cb68471",
+      "document_id": "ilunion:467794515244d0f26429",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://empleo.ilunion.com/job/Madrid-ILUNION-VidaS%C3%A9nior-Fisioterapia-consin-discapacidad-%28HMD%29-CDM-Pamplona-%28Madrid%29-Madr/1381129457/",
+      "province": "Madrid",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "Título ILUNION VidaSénior - Fisioterapia con/sin discapacidad (H/M/D) CDM Pamplona (Madrid) Población Madrid Fecha 29 dic 2026 Título ILUNION VidaSénior - Fisioterapia con/sin discapacidad (H/M/D) CDM Pamplona (Madrid) Población Madrid Fecha 29 dic 2026 Título ILUNION VidaSénior - Fisioterapia con/sin discapacidad (H/M/D) CDM Pamplona (Madrid) Población Madrid Fecha 29 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
+    },
+    "ilunion:51a09ad192010d116e88": {
+      "act_type": "oferta",
+      "content_hash": "0913530244912dcd6f8ae7eb005b360c97f822c04fc305e1eaeecd726c260339",
+      "document_id": "ilunion:51a09ad192010d116e88",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
+      "official_url": "https://empleo.ilunion.com/job/C%C3%B3rdoba-ILUNION-VidaS%C3%A9nior-Personal-de-Limpieza-%28HMD%29-consin-discapacidad-Residencia-Baena-%28C%C3%B3rdoba%29-C%C3%B3rd/1381116257/",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "PUESTO: ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba)"
     },
     "ilunion:53a29487a7a7bdd355e0": {
       "act_type": "oferta",
@@ -1437,7 +1461,7 @@
     },
     "trama:1169": {
       "act_type": "oferta",
-      "content_hash": "8f513fc074f7210c16fd062040410e64590b65ced6c81b2b22b720578130c864",
+      "content_hash": "4c337e229e0994fc8f4a28f7897337dcb3e59b40a955b6b6c29bf75895fbca47",
       "document_id": "trama:1169",
       "eligibility": "datos_insuficientes",
       "geographic_status": "dentro_80km",
@@ -1447,7 +1471,7 @@
       "publication_date": "2027-04-01",
       "source": "trama",
       "status": "plazo_desconocido",
-      "title": "Psicólogo/a para PMORVG Paracuellos de Jarama (Baja por maternidad) Paracuellos de Jarama, Com. de Madrid 01 de abril de 2027 ver"
+      "title": "PSICÓLOGO/A VVG - PMORVG Paracuellos de Jarama (Baja por maternidad) Paracuellos de Jarama, Com. de Madrid 01 de abril de 2027 ver"
     },
     "trama:1170": {
       "act_type": "oferta",
