@@ -285,6 +285,19 @@
       "status": "plazo_desconocido",
       "title": "Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Título ILUNION VidaSénior - Fisioterapeuta con/sin discapacidad (H/M/D) Residencia Sonseca (Toledo) Población Toledo Fecha 14 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del puesto."
     },
+    "ilunion:15f0f038533d8cf19070": {
+      "act_type": "oferta",
+      "content_hash": "a667800cda218194bb9dd251f13ea14860217c81d1f480fb28c089682461f638",
+      "document_id": "ilunion:15f0f038533d8cf19070",
+      "eligibility": "datos_insuficientes",
+      "geographic_status": "dentro_80km",
+      "municipality": "Madrid",
+      "official_url": "https://empleo.ilunion.com/job/Madrid-IILUNION-VidaS%C3%A9nior-Enfermer%C3%ADa-consin-discapacidad-%28HMD%29-CDM-V_V_-Justo-Sierra-%28Madrid%29-Madr/1379091857/",
+      "province": "Madrid",
+      "source": "ilunion",
+      "status": "plazo_desconocido",
+      "title": "PUESTO: IILUNION VidaSénior - Enfermería con/sin discapacidad (H/M/D) CDM V.V. Justo Sierra (Madrid)"
+    },
     "ilunion:176fae674d4ffc149118": {
       "act_type": "oferta",
       "content_hash": "03b12baaf19aec2d66171954dbcb20a89211d1a41dac4f3043f959e1f307b32f",
@@ -1281,7 +1294,7 @@
     },
     "trama:1147": {
       "act_type": "correccion",
-      "content_hash": "655347ed2d1eb09dc50955380840a18b8b7b21fa54ee0626846100d0a1395543",
+      "content_hash": "e946d0e4d8738bcbeb6eac0b6a65ba7041e1f24ab020079f9c766197a525dfd4",
       "deadline": "2026-12-31",
       "document_id": "trama:1147",
       "eligibility": "apta_probable",
@@ -1364,7 +1377,7 @@
     },
     "trama:1157": {
       "act_type": "resolucion",
-      "content_hash": "5f8c74d0bfdda9ecacfebde1f86e120acc2389aa1036540a76a62f9d7ac5f3b2",
+      "content_hash": "f7fa2d98128d74b228bee3e04aba07eaabdc9367aa8963d4fe2bd6a0a143c767",
       "deadline": "2027-01-31",
       "document_id": "trama:1157",
       "eligibility": "revisar",
