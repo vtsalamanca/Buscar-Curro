@@ -452,14 +452,14 @@
     },
     "ilunion:51a09ad192010d116e88": {
       "act_type": "oferta",
-      "content_hash": "0913530244912dcd6f8ae7eb005b360c97f822c04fc305e1eaeecd726c260339",
+      "content_hash": "de1a93547c46d4d12277599692c8abf587fff163230548babe4ec92e96015eaf",
       "document_id": "ilunion:51a09ad192010d116e88",
       "eligibility": "revisar",
       "geographic_status": "distancia_pendiente",
       "official_url": "https://empleo.ilunion.com/job/C%C3%B3rdoba-ILUNION-VidaS%C3%A9nior-Personal-de-Limpieza-%28HMD%29-consin-discapacidad-Residencia-Baena-%28C%C3%B3rdoba%29-C%C3%B3rd/1381116257/",
       "source": "ilunion",
       "status": "plazo_desconocido",
-      "title": "PUESTO: ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba)"
+      "title": "Título ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 29 dic 2026 Título ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 29 dic 2026 Título ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 29 dic 2026 Utilice la barra espaciadora para ver el contenido completo de la información del p"
     },
     "ilunion:53a29487a7a7bdd355e0": {
       "act_type": "oferta",
@@ -1297,14 +1297,14 @@
       "content_hash": "e946d0e4d8738bcbeb6eac0b6a65ba7041e1f24ab020079f9c766197a525dfd4",
       "deadline": "2026-12-31",
       "document_id": "trama:1147",
-      "eligibility": "apta_probable",
+      "eligibility": "caducada",
       "geographic_status": "dentro_80km",
       "municipality": "Madrid",
       "official_url": "https://www.trama.org/empleo/oferta.php?id=1147",
       "province": "Madrid",
       "publication_date": "2026-12-31",
       "source": "trama",
-      "status": "abierta",
+      "status": "cerrada_o_historica",
       "title": "Ver oferta"
     },
     "trama:1149": {
