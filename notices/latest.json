@@ -1,39 +1,54 @@
 {
-  "event_count": 2,
+  "event_count": 3,
   "events": [
     {
       "act_type": "oferta",
       "deadline": null,
-      "document_hash": "bfceab5ccaa8457d4609d1ba6cc84ed011f0e024a72e789cf2a9788612c9287a",
+      "document_hash": "94abb827d0a963fe0d9dcfe636637f9edb17606ab3c50f29b545ebc7a44575b9",
       "eligibility": "revisar",
       "geographic_status": "distancia_pendiente",
       "municipality": null,
       "province": null,
       "publication_date": null,
       "source": "ilunion",
-      "title": "Título ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 29 dic 2026 Título ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapacidad Residencia Baena (Córdoba) Población Córdoba Fecha 29 dic 2026 Título ILUNION VidaSénior Personal de Limpieza (H/M/D) con/sin discapaci",
+      "title": "PUESTO: ILUNION VidaSénior Coordinador/a Servicios Generales con/sin discapacidad (H/M/D)Residencia A Coruña",
       "type": "changed",
-      "url": "https://empleo.ilunion.com/job/C%C3%B3rdoba-ILUNION-VidaS%C3%A9nior-Personal-de-Limpieza-%28HMD%29-consin-discapacidad-Residencia-Baena-%28C%C3%B3rdoba%29-C%C3%B3rd/1381116257/",
+      "url": "https://empleo.ilunion.com/job/A-Coru%C3%B1a-ILUNION-VidaS%C3%A9nior-Coordinadora-Servicios-Generales-consin-discapacidad-%28HMD%29Residencia-A-Coru%C3%B1a-A-Co/1349588557/",
       "verified_offer": false
     },
     {
       "act_type": "oferta",
       "deadline": null,
-      "document_hash": "90dca93a6a9dda541fcc887bb987392c2570ebadf746abf1e84430e5358f88e5",
+      "document_hash": "d526b840c601b375041f7c1b9c978b80005b0e527a213fa774192b28d4ea7d51",
+      "eligibility": "revisar",
+      "geographic_status": "distancia_pendiente",
+      "municipality": null,
+      "province": null,
+      "publication_date": null,
+      "source": "ilunion",
+      "title": "Título ILUNION VidaSénior - Terapeuta Ocupacional con/sin discapacidad (H/M/D) Residencia Eirís (A Coruña) Población A Coruña Fecha 1 ene 2027 Título ILUNION VidaSénior - Terapeuta Ocupacional con/sin discapacidad (H/M/D) Residencia Eirís (A Coruña) Población A Coruña Fecha 1 ene 2027 Título ILUNION VidaSénior - Terapeuta Ocupacional con/sin discap",
+      "type": "changed",
+      "url": "https://empleo.ilunion.com/job/A-Coru%C3%B1a-ILUNION-VidaS%C3%A9nior-Terapeuta-Ocupacional-consin-discapacidad-%28HMD%29-Residencia-Eir%C3%ADs-%28A-Coru%C3%B1a%29-A-Co/1374021757/",
+      "verified_offer": false
+    },
+    {
+      "act_type": "convocatoria",
+      "deadline": null,
+      "document_hash": "241285a3c4aba938b4fea08d7339ffe140263e85cdf92d8c6650ba8df1d4748d",
       "eligibility": null,
       "geographic_status": null,
       "municipality": null,
       "province": null,
-      "publication_date": "2027-01-01",
+      "publication_date": "2027-01-02",
       "source": "boe",
-      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se modifican los acuerdos de especialización de las plazas de la Sección de Familia, Infancia y Capacidad de los Tribunales de Instancia de Lleida, Girona, Badalona, Granollers, Mataró, Sabadell y Terrassa.",
+      "title": "Resolución de 22 de diciembre de 2026, de la Universidad Jaume I, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y por el turno de reserva para personas con diversidad funcional, en la Escala Auxiliar Básica de Apoyo Administrativo.",
       "type": "new",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-32",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-103",
       "verified_offer": false
     }
   ],
   "events_truncated": false,
-  "generated_at": "2027-01-01T13:44:37+00:00",
+  "generated_at": "2027-01-02T12:20:20+00:00",
   "notice": "Candidatos preliminares, no plazas o vigencias confirmadas. Validar requisitos, fechas y ubicación en origen. No se presentan kilómetros por carretera.",
   "overall_status": "partial",
   "project": "Buscar-Curro",
@@ -45,13 +60,13 @@
       "new": 0,
       "source": "ett",
       "source_failures": [
-        "adecco"
+        "gi_group"
       ],
       "state_preserved": true,
       "status": "partial"
     },
     {
-      "changed": 1,
+      "changed": 2,
       "initial_baseline": false,
       "new": 0,
       "source": "publicas",
